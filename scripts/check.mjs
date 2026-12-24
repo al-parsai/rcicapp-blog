@@ -75,7 +75,7 @@ for (const a of articles) {
     for (const [, image, target] of body.matchAll(/(!?)\[[^\]]*\]\(\s*<?([^)\s>]+)/g)) {
       if (image) {
         if (!target.startsWith("images/") || !images.includes(target.slice(7))) bad(path, `image ${target} is not in images`);
-      } else if (!/^(https:\/\/|mailto:|\/(?![/\\]))/.test(target) || /^(https:\/\/([^/]*\.)?rcicapp\.ca)?\/api(\/|$)/i.test(target)) {
+      } else if (!/^(https:\/\/|mailto:|\/(?![/\\]))/.test(target) || /^(https:\/\/([^/]*\.)?rcicapp\.ca)?\/api(\/|$)/i.test(target) || /^https?:\/\/([^/]*\.)?(rcicapp\.com|rcic-app\.ca|app\.investatech\.com)(:|\/|$)/i.test(target)) {
         bad(path, `link ${target} is not allowed`);
       }
     }
