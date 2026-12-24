@@ -1,10 +1,33 @@
 {
   "articles": [
     {
+      "slug": "collecting-client-documents-transfer-room",
+      "category": "product",
+      "publishAt": "2027-01-01T13:00:00Z",
+      "images": [
+        "cover.png"
+      ],
+      "cover": {
+        "file": "cover.png",
+        "altEn": "Loose documents moving into one locked folder",
+        "altFr": "Des documents épars qui se rassemblent dans un seul dossier verrouillé"
+      },
+      "en": {
+        "title": "Collecting client documents: a Transfer Room routine that works",
+        "description": "One numbered request, two ways for the client to answer, and a same-day copy to your drive: a routine for collecting documents in Transfer Room."
+      },
+      "fr": {
+        "title": "Recueillir les documents d’un client : une routine avec la Salle de transfert",
+        "description": "Une demande numérotée, deux façons de répondre pour le client et une copie le jour même : une routine pour recueillir les documents."
+      }
+    },
+    {
       "slug": "advance-payments-client-account-rcic",
       "category": "practice",
       "publishAt": "2026-12-30T13:00:00Z",
-      "images": ["cover.png"],
+      "images": [
+        "cover.png"
+      ],
       "cover": {
         "file": "cover.png",
         "altEn": "A jar of coins beside an invoice marked complete",
@@ -23,7 +46,9 @@
       "slug": "ending-a-service-agreement-early-rcic",
       "category": "practice",
       "publishAt": "2026-12-28T13:00:00Z",
-      "images": ["cover.png"],
+      "images": [
+        "cover.png"
+      ],
       "cover": {
         "file": "cover.png",
         "altEn": "A closed client file beside a calendar with three dates marked",
