@@ -1,3 +1,42 @@
 {
-  "articles": []
+  "articles": [
+    {
+      "slug": "advance-payments-client-account-rcic",
+      "category": "practice",
+      "publishAt": "2026-12-30T13:00:00Z",
+      "images": ["cover.png"],
+      "cover": {
+        "file": "cover.png",
+        "altEn": "A jar of coins beside an invoice marked complete",
+        "altFr": "Un bocal de pièces de monnaie à côté d’une facture marquée comme terminée"
+      },
+      "en": {
+        "title": "Advance payments: when does the client’s money become yours?",
+        "description": "An RCIC’s guide to advance payments: when money goes into the client account, when you may invoice, and when you can take it out."
+      },
+      "fr": {
+        "title": "Paiements anticipés : quand l’argent du client devient-il le vôtre?",
+        "description": "Guide du CRIC sur les paiements anticipés : quand déposer l’argent dans le compte client, quand facturer et quand le retirer."
+      }
+    },
+    {
+      "slug": "ending-a-service-agreement-early-rcic",
+      "category": "practice",
+      "publishAt": "2026-12-28T13:00:00Z",
+      "images": ["cover.png"],
+      "cover": {
+        "file": "cover.png",
+        "altEn": "A closed client file beside a calendar with three dates marked",
+        "altFr": "Un dossier client fermé à côté d’un calendrier où trois dates sont marquées"
+      },
+      "en": {
+        "title": "Ending a service agreement early: an RCIC’s checklist under the Code",
+        "description": "When an RCIC may end a service agreement early, when the Code says you must, and the 10-day, 10-business-day and 30-day steps that follow."
+      },
+      "fr": {
+        "title": "Mettre fin à un contrat de services : l’aide-mémoire du CRIC selon le Code",
+        "description": "Quand un CRIC peut mettre fin à un contrat de services, quand le Code l’y oblige, et les étapes à suivre dans les 10 jours, 10 jours ouvrables et 30 jours."
+      }
+    }
+  ]
 }
