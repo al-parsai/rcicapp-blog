@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "slug": "service-agreement-checks-before-sending",
+      "category": "product",
+      "publishAt": "2027-01-02T13:00:00Z",
+      "images": [
+        "cover.png"
+      ],
+      "cover": {
+        "file": "cover.png",
+        "altEn": "An agreement with three items checked and one marked in red",
+        "altFr": "Une entente où trois éléments sont cochés et un autre est signalé en rouge"
+      },
+      "en": {
+        "title": "What RCIC App checks before a service agreement goes out",
+        "description": "Which gaps stop a service agreement from being sent, which only raise a warning, and what the software cannot judge for you."
+      },
+      "fr": {
+        "title": "Ce que RCIC App vérifie avant l’envoi d’une entente de service",
+        "description": "Les lacunes qui bloquent l’envoi d’une entente de service, celles qui ne donnent qu’un avertissement, et ce que le logiciel ne peut pas juger."
+      }
+    },
+    {
       "slug": "collecting-client-documents-transfer-room",
       "category": "product",
       "publishAt": "2027-01-01T13:00:00Z",
