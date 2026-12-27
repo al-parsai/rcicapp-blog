@@ -53,8 +53,17 @@ for (const a of articles) {
       if (imageType(readFileSync(path)) !== file.split(".").pop()) bad(path, "is not the type its name says");
     }
   }
-  if (a.cover !== undefined) {
+  // Al, 27 December 2026: every article has a heading image. It is also the
+  // picture LinkedIn, WhatsApp and others show, which want a wide one.
+  if (a.cover === undefined) bad(at, "needs a cover image");
+  else {
     if (!images.includes(a.cover?.file)) bad(at, "the cover is not in images");
+    const path = `articles/${a.slug}/images/${a.cover?.file}`;
+    if (!/\.png$/.test(a.cover?.file ?? "")) bad(at, "the cover must be a PNG");
+    else if (existsSync(path)) {
+      const bytes = readFileSync(path);
+      if (imageType(bytes) === "png" && (bytes.readUInt32BE(16) !== 1600 || bytes.readUInt32BE(20) !== 900)) bad(path, "a cover is 1600 by 900");
+    }
     text(`${at} cover.altEn`, a.cover?.altEn, 300);
     if (a.fr) text(`${at} cover.altFr`, a.cover?.altFr, 300);
   }
