@@ -38,8 +38,8 @@
         "description": "One numbered request, two ways for the client to answer, and a same-day copy to your drive: a routine for collecting documents in Transfer Room."
       },
       "fr": {
-        "title": "Recueillir les documents d’un client : une routine avec la Salle de transfert",
-        "description": "Une demande numérotée, deux façons de répondre pour le client et une copie le jour même : une routine pour recueillir les documents."
+        "title": "Recueillir les documents d’un client : une routine avec la Salle de transfert",
+        "description": "Une demande numérotée, deux façons de répondre pour le client et une copie le jour même : une routine pour recueillir les documents."
       }
     },
     {
@@ -59,8 +59,8 @@
         "description": "An RCIC’s guide to advance payments: when money goes into the client account, when you may invoice, and when you can take it out."
       },
       "fr": {
-        "title": "Paiements anticipés : quand l’argent du client devient-il le vôtre?",
-        "description": "Guide du CRIC sur les paiements anticipés : quand déposer l’argent dans le compte client, quand facturer et quand le retirer."
+        "title": "Paiements anticipés : quand l’argent du client devient-il le vôtre?",
+        "description": "Guide du CRIC sur les paiements anticipés : quand déposer l’argent dans le compte client, quand facturer et quand le retirer."
       }
     },
     {
@@ -80,7 +80,7 @@
         "description": "When an RCIC may end a service agreement early, when the Code says you must, and the 10-day, 10-business-day and 30-day steps that follow."
       },
       "fr": {
-        "title": "Mettre fin à un contrat de services : l’aide-mémoire du CRIC selon le Code",
+        "title": "Mettre fin à un contrat de services : l’aide-mémoire du CRIC selon le Code",
         "description": "Quand un CRIC peut mettre fin à un contrat de services, quand le Code l’y oblige, et les étapes à suivre dans les 10 jours, 10 jours ouvrables et 30 jours."
       }
     }

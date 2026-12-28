@@ -4,7 +4,7 @@ Avant d’envoyer la lettre, déterminez dans laquelle de ces deux situations vo
 
 ## Quand vous pouvez mettre fin au contrat
 
-L’article 34 pose trois conditions, et elles doivent toutes être réunies :
+L’article 34 pose trois conditions, et elles doivent toutes être réunies :
 
 1. Vous donnez au client un préavis raisonnable.
 2. Vous avez un motif valable.
@@ -12,15 +12,15 @@ L’article 34 pose trois conditions, et elles doivent toutes être réunies :
 
 Le Code donne comme exemples de motifs valables le client qui vous a trompé, qui vous a donné des instructions insuffisantes, qui n’a pas tenu compte de vos conseils sur un point important ou qui n’a pas payé comme convenu.
 
-C’est la troisième condition qui piège les consultants. Supposons qu’un client vous doive 1 500 $ et que son statut expire dans neuf jours. Vous avez un motif valable. Vous n’avez probablement pas de bon moment pour partir.
+C’est la troisième condition qui piège les consultants. Supposons qu’un client vous doive 1 500 $ et que son statut expire dans neuf jours. Vous avez un motif valable. Vous n’avez probablement pas de bon moment pour partir.
 
-Le Code ne fixe aucun nombre de jours pour le « préavis raisonnable ». Le Guide d’interprétation du Collège le rattache au tort causé : le préavis n’est pas raisonnable si votre départ nuit au statut d’immigration ou de citoyenneté du client. Il suggère de partir, si possible, entre deux échéances ou deux étapes du travail.
+Le Code ne fixe aucun nombre de jours pour le « préavis raisonnable ». Le Guide d’interprétation du Collège le rattache au tort causé : le préavis n’est pas raisonnable si votre départ nuit au statut d’immigration ou de citoyenneté du client. Il suggère de partir, si possible, entre deux échéances ou deux étapes du travail.
 
 Regardez donc le calendrier du dossier avant de regarder le solde impayé.
 
 ## Quand vous devez y mettre fin
 
-L’article 35 ne vous laisse pas le choix. Vous devez mettre fin au contrat si :
+L’article 35 ne vous laisse pas le choix. Vous devez mettre fin au contrat si :
 
 - le client ne veut plus de vos services;
 - le client insiste pour adopter une conduite malhonnête, frauduleuse ou illégale, ou contraire au Code, alors que vous le lui avez déconseillé;
@@ -29,7 +29,7 @@ L’article 35 ne vous laisse pas le choix. Vous devez mettre fin au contrat si 
 
 Dans les deux derniers cas, vous devez aussi, si possible, diriger le client vers une autre personne compétente et autorisée à le représenter. Le Guide précise de ne pas accepter de commission pour cette recommandation.
 
-Le premier point passe facilement inaperçu. Un client qui écrit « arrêtez de travailler sur mon dossier » ne l’a pas mis en pause. Confirmez par écrit ce qu’il veut dire, puis traitez la demande comme une résiliation.
+Le premier point passe facilement inaperçu. Un client qui écrit « arrêtez de travailler sur mon dossier » ne l’a pas mis en pause. Confirmez par écrit ce qu’il veut dire, puis traitez la demande comme une résiliation.
 
 ## Les délais qui commencent ensuite
 
@@ -63,7 +63,7 @@ Si une audience approche, prévoyez que vous pourriez devoir y assister.
 
 ## Ce qu’il faut verser au dossier
 
-Le Guide demande aux titulaires de permis de conserver une trace détaillée des mesures prises et de leurs motifs. Une courte note de fermeture convient bien. Indiquez-y :
+Le Guide demande aux titulaires de permis de conserver une trace détaillée des mesures prises et de leurs motifs. Une courte note de fermeture convient bien. Indiquez-y :
 
 - le motif, et s’il relève de l’article 34 ou de l’article 35;
 - les échéances à venir au jour du préavis, et pourquoi un départ à ce moment ne causait pas de préjudice grave au client;
@@ -81,7 +81,7 @@ Le deuxième point de cette liste est celui qu’on oublie. Si le client porte p
 
 > Nous mettons fin à notre contrat de services du [date], à compter du [date], parce que [motif].
 >
-> Voici les dates à venir dans votre dossier : [date et ce qui est attendu]. Nous ferons / ne ferons pas [élément] avant la date de fin.
+> Voici les dates à venir dans votre dossier : [date et ce qui est attendu]. Nous ferons / ne ferons pas [élément] avant la date de fin.
 >
 > Au plus tard le [date], nous vous remettrons vos documents, rendrons compte des sommes reçues, vous enverrons une facture définitive et vous rembourserons toute somme qui vous est due.
 >
