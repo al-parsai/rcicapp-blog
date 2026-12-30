@@ -53,9 +53,9 @@ The **Audit log** tab shows what happened and when: sent, viewed, downloaded. If
 
 ## Move the files to your record
 
-A Transfer Room is for exchange, not storage. Each transfer has an expiry date chosen by the sender: 30 days unless they change it, and 90 at most. After that, the files are removed from the room.
+A Transfer Room is where you and your client exchange files. Keeping a complete client file is still your firm's responsibility.
 
-Your duty to keep the client's file lasts much longer than that. So make this a habit: when a document arrives, open it, check it, and copy it to your drive the same day. With Google Drive connected, each received file has a **Copy to Drive** button that puts it in the client's folder.
+So make this a habit: when a document arrives, open it, check it, and copy it to your drive the same day. With Google Drive connected, each received file has a **Copy to Drive** button that puts it in the client's folder.
 
 ## Before you add a second person
 

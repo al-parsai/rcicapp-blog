@@ -53,9 +53,9 @@ L’onglet **Journal d’audit** montre ce qui s’est passé et quand : envoy�
 
 ## Déplacer les fichiers vers votre dossier permanent
 
-Une Salle de transfert sert à échanger, pas à conserver. Chaque transfert a une date d’expiration choisie par l’expéditeur : 30 jours s’il ne la change pas, et 90 au maximum. Ensuite, les fichiers sont retirés de la salle.
+Une Salle de transfert est l’endroit où vous et votre client échangez des fichiers. La tenue d’un dossier client complet demeure la responsabilité de votre cabinet.
 
-Votre obligation de conserver le dossier du client dure beaucoup plus longtemps. Prenez donc cette habitude : quand un document arrive, ouvrez-le, vérifiez-le et copiez-le sur votre lecteur le jour même. Si Google Drive est connecté, chaque fichier reçu a un bouton **Copier vers Drive** qui le place dans le dossier du client.
+Prenez donc cette habitude : quand un document arrive, ouvrez-le, vérifiez-le et copiez-le sur votre lecteur le jour même. Si Google Drive est connecté, chaque fichier reçu a un bouton **Copier vers Drive** qui le place dans le dossier du client.
 
 ## Avant d’ajouter une deuxième personne
 
